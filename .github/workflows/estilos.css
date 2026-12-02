@@ -1,0 +1,234 @@
+
+/***  Diseño general de la aplicacion  */
+body {
+    font-family: Arial, sans-serif;
+    text-align: center;
+    background-color: #f2f2f2;
+    margin: 0;
+}
+
+
+/*** Formato del encabezado fijo con una imagen  */ 
+.encabezado {                                          /*** Diseño (tamaño) del encabezado */
+    position: fixed;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100px;
+    box-sizing: border-box;
+    z-index: 1000;
+
+    background-image: url("imagenes/cocina.jpg");      /*** Diseño de la imagen en el encabezado */ 
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+
+    color: white;
+    text-align: center;
+    padding: 20px;
+}
+
+
+/*** Formato del texto en el encabezado */
+.encabezado h1 {
+    margin: 0;
+    font-size: 28px;
+    text-shadow: 2px 2px 4px black;
+}
+
+
+/*** Declaracion de cuerpo de la pagina principal */
+main {
+    padding-top: 120px;
+}
+
+
+/*** Formato de la distribucion de productos */
+.productos {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: 20px;
+}
+
+
+/*** Formato de los recuadros de los productos */
+.producto {
+    width: 300px;
+    padding: 15px;
+    box-sizing: border-box;
+
+    background-color: white;
+    border: 1px solid #ccc;
+    border-radius: 10px;
+
+    display: flex;
+    flex-direction: row;
+    align-items: center;
+    justify-content: space-around;
+    flex-wrap: wrap;
+    gap: 8px;
+}
+
+
+/*** Formato de las imagenes de los productos */
+.producto img {
+    width: 117px;
+    height: 108px;
+    object-fit: cover;
+    display: block;
+    margin: 0 auto;
+}
+
+
+/*** Formato del texto en los productos */
+.producto h3 {
+    width: 100%;
+    margin: 5px 0;
+}
+
+
+/*** Formato de los botones */
+.producto button {
+    padding: 8px;
+    margin: 2px;
+    cursor: pointer;
+    background-color: #eeeeee;
+    color: black;
+    border: 1px solid #999;
+    border-radius: 4px;
+}
+
+
+/*** Formato de los botones del precio */
+.producto button.precio {
+    background-color: #eeeeee;
+    color: black;
+    cursor: default;
+}
+
+
+/*** Formato del boton seleccionado. Cambia a color verde  */
+/*** Esta regla se aplica cuando JavaScript cambia el boton a "seleccionado" */
+.producto button.seleccionado {
+    background-color: #008000;
+    color: #ffffff;
+    border: 2px solid #005500;
+    font-weight: bold;
+}
+
+
+/*** Cambio del apuntador (a una manita) cuando pasa por el boton de seleccion */
+.producto button.seleccionado:hover {
+    background-color: #006400;
+    color: #ffffff;
+}
+
+
+/*** Estado de seleccion del producto */ 
+.producto p {
+    width: 100%;
+    margin: 5px 0;
+}
+
+
+/*** Boton de comprar seleccionados */
+.comprar {
+    background-color: green;
+    color: white;
+    font-size: 16px;
+    padding: 12px 25px;
+    margin: 20px;
+    cursor: pointer;
+    border: none;
+    border-radius: 5px;
+}
+
+
+/*** Formato de pie de pagina */
+.pie-pagina {
+    background-color: #222222;
+    color: white;
+    text-align: center;
+    padding: 20px;
+    margin-top: 30px;
+}
+
+
+/*** Formato del parrafo del pie de pagina */
+.pie-pagina p {
+    margin: 8px;
+}
+
+
+/*** Oculta una pantalla cuando tiene el atributo hidden (no muestra los datos) */
+#pantallaProductos[hidden],
+#pantallaDetalle[hidden] {
+    display: none;
+}
+
+
+/*** Título del detalle */
+.detalle-compra h2 {
+    color: #333333;
+    margin-bottom: 20px;
+}
+
+
+/* Productos incluidos en la compra */
+#contenidoDetalle {
+    text-align: left;
+    margin: 20px 0;
+    line-height: 1.8;
+}
+
+
+/* Total a pagar */
+#totalCompra {
+    font-size: 22px;
+    color: #008000;
+    margin: 20px 0;
+}
+
+
+/* Estilo común para los botones del detalle */
+.boton-regresar,
+.boton-aceptar {
+    padding: 10px 25px;
+    margin: 8px;
+    border: none;
+    border-radius: 5px;
+    font-size: 16px;
+    cursor: pointer;
+}
+
+
+/* Botón Regresar */
+.boton-regresar {
+    background-color: #666666;
+    color: white;
+}
+
+
+/* Botón Aceptar */
+.boton-aceptar {
+    background-color: #008000;
+    color: white;
+}
+
+
+/* Cambio de color al pasar el apuntador */
+.boton-regresar:hover {
+    background-color: #444444;
+}
+
+
+.boton-aceptar:hover {
+    background-color: #006400;
+}
+
+
+
+
+
+
